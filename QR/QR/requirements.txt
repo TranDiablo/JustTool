@@ -1,0 +1,10 @@
+# QR Code Generator - Python Dependencies
+
+# Tạo mã QR
+qrcode>=7.4.0
+
+# Xử lý hình ảnh
+Pillow>=9.0.0
+
+# Giao diện đồ họa
+tkinter
