@@ -1,0 +1,10 @@
+# ATIN Apk Tool - Python Dependencies
+
+# Giao diện
+tkinter
+
+# Xử lý hình ảnh
+Pillow>=9.0.0
+
+# Build tool
+pyinstaller>=5.0.0
