@@ -1,0 +1,3 @@
+# No additional packages required - using standard Python libraries
+# Make sure you have ADB (Android Debug Bridge) installed on your system
+# and added to your system PATH 
